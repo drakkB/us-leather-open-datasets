@@ -1,0 +1,29 @@
+{
+  "name": "us-leather-open-datasets-2026",
+  "title": "ScoreLook US Open Leather Climate & Brand Label Transparency Datasets (2026)",
+  "description": "Two CC BY 4.0 open US consumer research datasets published by ScoreLook (scorelook.style): (1) 50-State NOAA 1991-2020 Real Leather & Suede Climate and Official Clothing Sales Tax Atlas; (2) 44-Brand US Real-Leather Label Transparency Index (FTC 16 CFR Part 24).",
+  "homepage": "https://scorelook.style/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-leather-climate-atlas-2026",
+      "path": "us-leather-climate-atlas-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "50 US states: NOAA 1991-2020 monthly leather & suede comfort calendars, snow/heat/humidity thresholds, and official state clothing sales tax rates."
+    },
+    {
+      "name": "us-leather-transparency-2026",
+      "path": "us-leather-transparency-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "44 US & designer brands across 226 verified in-stock real-leather listings: FTC 16 CFR Part 24 Label detail scores (0-5), hides, origins, USD price ranges, and 5-year cost per wear."
+    }
+  ]
+}
