@@ -1,0 +1,45 @@
+rank,slug,brand,profile_url,verified_pieces,apparel_pieces,footwear_pairs,categories,avg_label_score,full_5_of_5_count,min_price_usd,max_price_usd,median_price_usd,median_cpw_5yr_usd,hide_named_pct,lining_stated_pct,care_or_outsole_stated_pct,origin_stated_pct,measurement_or_heel_stated_pct,hides_declared,countries_declared,observed_markdowns
+1,sarah-flint,Sarah Flint,https://scorelook.style/us-leather-brands/sarah-flint,5,0,5,footwear,4.6,3,379.0,529.0,495.0,1.66,60,100,100,100,100,calfskin|patent leather,Italy,4
+2,the-frankie-shop,The Frankie Shop,https://scorelook.style/us-leather-brands/the-frankie-shop,9,9,0,skirts|pants|jackets,4.1,5,470.0,890.0,583.0,2.43,100,78,100,67,67,cowhide|goatskin|lambskin,India|India (handmade),0
+3,allsaints,AllSaints,https://scorelook.style/us-leather-brands/allsaints,2,2,0,skirts,4.0,0,256.9,349.3,303.1,1.27,100,100,100,100,0,cowhide suede|goatskin,India,2
+4,sprwmn,SPRWMN,https://scorelook.style/us-leather-brands/sprwmn,6,6,0,skirts|pants|dresses,3.7,0,540.0,1695.0,1385.0,5.77,100,100,100,0,67,lambskin|lambskin suede,,1
+5,freda-salvador,Freda Salvador,https://scorelook.style/us-leather-brands/freda-salvador,6,0,6,footwear,3.2,0,368.0,598.0,428.0,1.78,83,33,83,33,83,calfskin|suede (hide not named),Spain,0
+6,staud,STAUD,https://scorelook.style/us-leather-brands/staud,6,6,0,skirts|pants|jackets,3.2,0,647.0,972.0,842.0,5.4,100,100,100,0,17,cowhide|goatskin|lambskin,,1
+7,larroude,Larroude,https://scorelook.style/us-leather-brands/larroude,4,0,4,footwear,3.0,0,265.0,425.0,322.0,1.61,50,75,100,0,75,patent leather,,1
+8,margaux,Margaux,https://scorelook.style/us-leather-brands/margaux,4,0,4,footwear,3.0,0,485.0,645.0,560.0,2.33,100,75,25,75,25,calfskin|lambskin|suede (hide not named),Spain,0
+9,mansur-gavriel,Mansur Gavriel,https://scorelook.style/us-leather-brands/mansur-gavriel,4,0,4,footwear,3.0,0,545.0,745.0,695.0,2.9,100,0,0,100,100,lambskin,Italy|Portugal,0
+10,kallmeyer,Kallmeyer,https://scorelook.style/us-leather-brands/kallmeyer,4,4,0,pants|jackets,3.0,0,1920.0,2150.0,2070.0,8.62,100,100,0,100,0,calfskin|lambskin,Morocco,0
+11,dear-frances,Dear Frances,https://scorelook.style/us-leather-brands/dear-frances,3,0,3,footwear,3.0,0,495.0,695.0,680.0,2.83,67,33,100,100,0,lambskin,Italy,0
+12,nobodys-child,Nobody's Child,https://scorelook.style/us-leather-brands/nobodys-child,1,1,0,skirts,3.0,0,478.0,478.0,478.0,1.99,0,100,100,0,100,hide not named,,0
+13,banana-republic,Banana Republic,https://scorelook.style/us-leather-brands/banana-republic,1,1,0,pants,3.0,0,700.0,700.0,700.0,2.92,0,100,100,0,100,hide not named,Imported (country not given),0
+14,deadwood-studios,Deadwood Studios,https://scorelook.style/us-leather-brands/deadwood-studios,7,7,0,pants|dresses|jackets,2.9,0,205.0,805.0,670.0,2.79,100,86,100,0,0,cowhide|lambskin,,2
+15,toteme,Toteme,https://scorelook.style/us-leather-brands/toteme,9,3,6,skirts|pants|footwear,2.8,0,335.0,2240.0,880.0,3.67,78,56,33,78,33,cowhide|lambskin|patent leather|suede (hide not named),Italy|Turkey,4
+16,loeffler-randall,Loeffler Randall,https://scorelook.style/us-leather-brands/loeffler-randall,6,0,6,footwear,2.7,0,350.0,450.0,362.5,1.51,100,0,83,0,83,lambskin|suede (hide not named),,0
+17,simkhai,SIMKHAI,https://scorelook.style/us-leather-brands/simkhai,11,11,0,skirts|pants|dresses|jackets,2.5,0,598.0,2495.0,1095.0,4.56,55,45,100,0,55,goatskin suede|lambskin|suede (hide not named),Imported (country not given),4
+18,lagence,L'AGENCE,https://scorelook.style/us-leather-brands/lagence,2,2,0,pants,2.5,0,725.0,2200.0,1462.5,6.09,100,0,50,0,100,lambskin,Imported (country not given),1
+19,veronica-beard,Veronica Beard,https://scorelook.style/us-leather-brands/veronica-beard,10,4,6,skirts|jackets|footwear,2.4,0,263.0,1798.0,495.0,2.06,70,90,10,0,70,lambskin|suede (hide not named),,1
+20,retrofete,Retrofete,https://scorelook.style/us-leather-brands/retrofete,5,5,0,pants|jackets,2.4,0,348.0,1048.0,798.0,3.33,100,0,40,100,0,goatskin suede|lambskin,India,1
+21,co,Co,https://scorelook.style/us-leather-brands/co,5,5,0,skirts|pants,2.4,0,1015.0,2295.0,1795.0,4.48,40,0,100,0,100,goatskin,,5
+22,anine-bing,Anine Bing,https://scorelook.style/us-leather-brands/anine-bing,3,0,3,footwear,2.3,0,395.0,495.0,425.0,1.77,0,0,33,100,100,hide not named,Portugal|Spain,0
+23,joseph,Joseph,https://scorelook.style/us-leather-brands/joseph,11,11,0,skirts|pants|dresses,2.1,0,842.8,3725.0,1855.0,7.73,82,0,100,0,27,goatskin|lambskin|sheepskin,,4
+24,christopher-esber,Christopher Esber,https://scorelook.style/us-leather-brands/christopher-esber,9,9,0,skirts|pants|dresses|jackets,2.0,0,1020.0,3995.0,1595.0,6.65,100,78,22,0,0,goatskin|lambskin|sheepskin,,3
+25,re-done,RE/DONE,https://scorelook.style/us-leather-brands/re-done,6,6,0,skirts|pants|jackets,2.0,0,360.0,1295.0,717.5,2.38,67,33,83,0,17,calfskin suede|cowhide|lambskin,,4
+26,ulla-johnson,Ulla Johnson,https://scorelook.style/us-leather-brands/ulla-johnson,5,5,0,skirts|pants|dresses,2.0,0,760.0,2200.0,1400.0,5.83,100,0,80,20,0,lambskin,Italy,2
+27,schutz,Schutz,https://scorelook.style/us-leather-brands/schutz,4,0,4,footwear,2.0,0,110.6,258.0,213.0,0.89,25,0,100,0,75,patent leather,,1
+28,veda,VEDA,https://scorelook.style/us-leather-brands/veda,4,4,0,pants|jackets,2.0,0,398.0,598.0,473.0,1.98,100,25,0,0,75,lambskin|lambskin suede,,0
+29,bassike,Bassike,https://scorelook.style/us-leather-brands/bassike,3,3,0,pants|jackets,2.0,0,895.0,3000.0,2000.0,8.33,0,100,100,0,0,hide not named,,1
+30,nili-lotan,Nili Lotan,https://scorelook.style/us-leather-brands/nili-lotan,2,2,0,pants,2.0,0,1990.0,1990.0,1990.0,5.38,100,0,100,0,0,calfskin|lambskin,,2
+31,boden,Boden,https://scorelook.style/us-leather-brands/boden,1,1,0,skirts,2.0,0,460.0,460.0,460.0,1.92,0,100,100,0,0,suede (hide not named),,0
+32,good-american,Good American,https://scorelook.style/us-leather-brands/good-american,1,1,0,pants,2.0,0,498.0,498.0,498.0,2.08,100,0,100,0,0,lambskin,,0
+33,ramy-brook,Ramy Brook,https://scorelook.style/us-leather-brands/ramy-brook,1,1,0,pants,2.0,0,1295.0,1295.0,1295.0,3.78,0,0,100,0,100,hide not named,,1
+34,proenza-schouler,Proenza Schouler,https://scorelook.style/us-leather-brands/proenza-schouler,9,4,5,skirts|pants|footwear,1.9,0,890.0,2990.0,1015.0,4.15,100,0,33,0,56,calfskin|calfskin suede|goatskin|lambskin,,1
+35,gabriela-hearst,Gabriela Hearst,https://scorelook.style/us-leather-brands/gabriela-hearst,9,9,0,skirts|pants|dresses,1.8,0,975.0,10500.0,5990.0,27.08,56,22,0,100,0,goatskin suede|lambskin,Italy,0
+36,frame,FRAME,https://scorelook.style/us-leather-brands/frame,6,6,0,skirts|pants|jackets,1.8,0,749.0,1698.0,1008.5,4.2,100,0,50,0,33,calfskin suede|lambskin|lambskin suede,,4
+37,lamarque,LAMARQUE,https://scorelook.style/us-leather-brands/lamarque,8,8,0,skirts|pants|dresses|jackets,1.6,0,260.0,995.0,323.0,1.34,100,62,0,0,0,goatskin suede|lambskin,,6
+38,khaite,Khaite,https://scorelook.style/us-leather-brands/khaite,8,2,6,pants|footwear,1.5,0,445.0,5400.0,1035.0,4.31,50,0,38,38,25,calfskin|lambskin|patent leather,Italy,3
+39,cult-gaia,Cult Gaia,https://scorelook.style/us-leather-brands/cult-gaia,8,5,3,pants|jackets|footwear,1.5,0,698.0,2298.0,1448.0,6.04,75,0,25,12,38,lambskin,Italy,0
+40,understated-leather,Understated Leather,https://scorelook.style/us-leather-brands/understated-leather,2,2,0,pants,1.5,0,269.99,379.99,324.99,1.35,50,0,0,0,100,goatskin suede|suede (hide not named),,2
+41,jenni-kayne,Jenni Kayne,https://scorelook.style/us-leather-brands/jenni-kayne,4,0,4,footwear,1.2,0,445.0,645.0,530.0,2.21,0,0,25,75,25,hide not named,Italy,0
+42,m-gemi,M.Gemi,https://scorelook.style/us-leather-brands/m-gemi,5,0,5,footwear,1.0,0,145.0,478.0,448.0,1.87,20,0,60,0,20,suede (hide not named),,1
+43,alice-and-olivia,Alice + Olivia,https://scorelook.style/us-leather-brands/alice-and-olivia,5,5,0,pants|jackets,1.0,0,777.0,1995.0,1137.0,4.74,100,0,0,0,0,lambskin|lambskin suede,,3
+44,tibi,Tibi,https://scorelook.style/us-leather-brands/tibi,2,2,0,skirts,1.0,0,1195.0,1395.0,1295.0,5.39,100,0,0,0,0,lambskin,,0
