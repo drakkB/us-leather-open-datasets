@@ -1,0 +1,1372 @@
+{
+  "dataset": "ScoreLook US Real-Leather Brand Transparency Index (2026)",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "ScoreLook (ScoreZenith) — https://scorelook.style/us-leather-brands",
+  "methodology_url": "https://scorelook.style/methodology",
+  "survey_dates": {
+    "skirts_and_pants": "November 29 and 30, 2026",
+    "dresses_and_jackets": "December 1 and 9, 2026",
+    "footwear": "December 7, 2026"
+  },
+  "total_brands": 44,
+  "total_verified_pieces": 226,
+  "overall_avg_label_score": 2.4,
+  "ftc_note": "Label detail score (0-5) measures objective disclosures on official US store pages (16 CFR Part 24), never garment feel or lab wear performance.",
+  "brands": [
+    {
+      "rank": 1,
+      "slug": "sarah-flint",
+      "brand": "Sarah Flint",
+      "profile_url": "https://scorelook.style/us-leather-brands/sarah-flint",
+      "verified_pieces": 5,
+      "apparel_pieces": 0,
+      "footwear_pairs": 5,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 4.6,
+      "full_5_of_5_count": 3,
+      "min_price_usd": 379.0,
+      "max_price_usd": 529.0,
+      "median_price_usd": 495.0,
+      "median_cpw_5yr_usd": 1.66,
+      "hide_named_pct": 60,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "calfskin",
+        "patent leather"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 4
+    },
+    {
+      "rank": 2,
+      "slug": "the-frankie-shop",
+      "brand": "The Frankie Shop",
+      "profile_url": "https://scorelook.style/us-leather-brands/the-frankie-shop",
+      "verified_pieces": 9,
+      "apparel_pieces": 9,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 4.1,
+      "full_5_of_5_count": 5,
+      "min_price_usd": 470.0,
+      "max_price_usd": 890.0,
+      "median_price_usd": 583.0,
+      "median_cpw_5yr_usd": 2.43,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 78,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 67,
+      "measurement_or_heel_stated_pct": 67,
+      "hides_declared": [
+        "cowhide",
+        "goatskin",
+        "lambskin"
+      ],
+      "countries_declared": [
+        "India",
+        "India (handmade)"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 3,
+      "slug": "allsaints",
+      "brand": "AllSaints",
+      "profile_url": "https://scorelook.style/us-leather-brands/allsaints",
+      "verified_pieces": 2,
+      "apparel_pieces": 2,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts"
+      ],
+      "avg_label_score": 4.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 256.9,
+      "max_price_usd": 349.3,
+      "median_price_usd": 303.1,
+      "median_cpw_5yr_usd": 1.27,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "cowhide suede",
+        "goatskin"
+      ],
+      "countries_declared": [
+        "India"
+      ],
+      "observed_markdowns": 2
+    },
+    {
+      "rank": 4,
+      "slug": "sprwmn",
+      "brand": "SPRWMN",
+      "profile_url": "https://scorelook.style/us-leather-brands/sprwmn",
+      "verified_pieces": 6,
+      "apparel_pieces": 6,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses"
+      ],
+      "avg_label_score": 3.7,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 540.0,
+      "max_price_usd": 1695.0,
+      "median_price_usd": 1385.0,
+      "median_cpw_5yr_usd": 5.77,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 67,
+      "hides_declared": [
+        "lambskin",
+        "lambskin suede"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 5,
+      "slug": "freda-salvador",
+      "brand": "Freda Salvador",
+      "profile_url": "https://scorelook.style/us-leather-brands/freda-salvador",
+      "verified_pieces": 6,
+      "apparel_pieces": 0,
+      "footwear_pairs": 6,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 3.2,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 368.0,
+      "max_price_usd": 598.0,
+      "median_price_usd": 428.0,
+      "median_cpw_5yr_usd": 1.78,
+      "hide_named_pct": 83,
+      "lining_stated_pct": 33,
+      "care_or_outsole_stated_pct": 83,
+      "origin_stated_pct": 33,
+      "measurement_or_heel_stated_pct": 83,
+      "hides_declared": [
+        "calfskin",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [
+        "Spain"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 6,
+      "slug": "staud",
+      "brand": "STAUD",
+      "profile_url": "https://scorelook.style/us-leather-brands/staud",
+      "verified_pieces": 6,
+      "apparel_pieces": 6,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 3.2,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 647.0,
+      "max_price_usd": 972.0,
+      "median_price_usd": 842.0,
+      "median_cpw_5yr_usd": 5.4,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 17,
+      "hides_declared": [
+        "cowhide",
+        "goatskin",
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 7,
+      "slug": "larroude",
+      "brand": "Larroude",
+      "profile_url": "https://scorelook.style/us-leather-brands/larroude",
+      "verified_pieces": 4,
+      "apparel_pieces": 0,
+      "footwear_pairs": 4,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 265.0,
+      "max_price_usd": 425.0,
+      "median_price_usd": 322.0,
+      "median_cpw_5yr_usd": 1.61,
+      "hide_named_pct": 50,
+      "lining_stated_pct": 75,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 75,
+      "hides_declared": [
+        "patent leather"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 8,
+      "slug": "margaux",
+      "brand": "Margaux",
+      "profile_url": "https://scorelook.style/us-leather-brands/margaux",
+      "verified_pieces": 4,
+      "apparel_pieces": 0,
+      "footwear_pairs": 4,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 485.0,
+      "max_price_usd": 645.0,
+      "median_price_usd": 560.0,
+      "median_cpw_5yr_usd": 2.33,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 75,
+      "care_or_outsole_stated_pct": 25,
+      "origin_stated_pct": 75,
+      "measurement_or_heel_stated_pct": 25,
+      "hides_declared": [
+        "calfskin",
+        "lambskin",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [
+        "Spain"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 9,
+      "slug": "mansur-gavriel",
+      "brand": "Mansur Gavriel",
+      "profile_url": "https://scorelook.style/us-leather-brands/mansur-gavriel",
+      "verified_pieces": 4,
+      "apparel_pieces": 0,
+      "footwear_pairs": 4,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 545.0,
+      "max_price_usd": 745.0,
+      "median_price_usd": 695.0,
+      "median_cpw_5yr_usd": 2.9,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Italy",
+        "Portugal"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 10,
+      "slug": "kallmeyer",
+      "brand": "Kallmeyer",
+      "profile_url": "https://scorelook.style/us-leather-brands/kallmeyer",
+      "verified_pieces": 4,
+      "apparel_pieces": 4,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 1920.0,
+      "max_price_usd": 2150.0,
+      "median_price_usd": 2070.0,
+      "median_cpw_5yr_usd": 8.62,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "calfskin",
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Morocco"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 11,
+      "slug": "dear-frances",
+      "brand": "Dear Frances",
+      "profile_url": "https://scorelook.style/us-leather-brands/dear-frances",
+      "verified_pieces": 3,
+      "apparel_pieces": 0,
+      "footwear_pairs": 3,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 495.0,
+      "max_price_usd": 695.0,
+      "median_price_usd": 680.0,
+      "median_cpw_5yr_usd": 2.83,
+      "hide_named_pct": 67,
+      "lining_stated_pct": 33,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 12,
+      "slug": "nobodys-child",
+      "brand": "Nobody's Child",
+      "profile_url": "https://scorelook.style/us-leather-brands/nobodys-child",
+      "verified_pieces": 1,
+      "apparel_pieces": 1,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 478.0,
+      "max_price_usd": 478.0,
+      "median_price_usd": 478.0,
+      "median_cpw_5yr_usd": 1.99,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "hide not named"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 13,
+      "slug": "banana-republic",
+      "brand": "Banana Republic",
+      "profile_url": "https://scorelook.style/us-leather-brands/banana-republic",
+      "verified_pieces": 1,
+      "apparel_pieces": 1,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants"
+      ],
+      "avg_label_score": 3.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 700.0,
+      "max_price_usd": 700.0,
+      "median_price_usd": 700.0,
+      "median_cpw_5yr_usd": 2.92,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "hide not named"
+      ],
+      "countries_declared": [
+        "Imported (country not given)"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 14,
+      "slug": "deadwood-studios",
+      "brand": "Deadwood Studios",
+      "profile_url": "https://scorelook.style/us-leather-brands/deadwood-studios",
+      "verified_pieces": 7,
+      "apparel_pieces": 7,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants",
+        "dresses",
+        "jackets"
+      ],
+      "avg_label_score": 2.9,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 205.0,
+      "max_price_usd": 805.0,
+      "median_price_usd": 670.0,
+      "median_cpw_5yr_usd": 2.79,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 86,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "cowhide",
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 2
+    },
+    {
+      "rank": 15,
+      "slug": "toteme",
+      "brand": "Toteme",
+      "profile_url": "https://scorelook.style/us-leather-brands/toteme",
+      "verified_pieces": 9,
+      "apparel_pieces": 3,
+      "footwear_pairs": 6,
+      "categories": [
+        "skirts",
+        "pants",
+        "footwear"
+      ],
+      "avg_label_score": 2.8,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 335.0,
+      "max_price_usd": 2240.0,
+      "median_price_usd": 880.0,
+      "median_cpw_5yr_usd": 3.67,
+      "hide_named_pct": 78,
+      "lining_stated_pct": 56,
+      "care_or_outsole_stated_pct": 33,
+      "origin_stated_pct": 78,
+      "measurement_or_heel_stated_pct": 33,
+      "hides_declared": [
+        "cowhide",
+        "lambskin",
+        "patent leather",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [
+        "Italy",
+        "Turkey"
+      ],
+      "observed_markdowns": 4
+    },
+    {
+      "rank": 16,
+      "slug": "loeffler-randall",
+      "brand": "Loeffler Randall",
+      "profile_url": "https://scorelook.style/us-leather-brands/loeffler-randall",
+      "verified_pieces": 6,
+      "apparel_pieces": 0,
+      "footwear_pairs": 6,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 2.7,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 350.0,
+      "max_price_usd": 450.0,
+      "median_price_usd": 362.5,
+      "median_cpw_5yr_usd": 1.51,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 83,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 83,
+      "hides_declared": [
+        "lambskin",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 17,
+      "slug": "simkhai",
+      "brand": "SIMKHAI",
+      "profile_url": "https://scorelook.style/us-leather-brands/simkhai",
+      "verified_pieces": 11,
+      "apparel_pieces": 11,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses",
+        "jackets"
+      ],
+      "avg_label_score": 2.5,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 598.0,
+      "max_price_usd": 2495.0,
+      "median_price_usd": 1095.0,
+      "median_cpw_5yr_usd": 4.56,
+      "hide_named_pct": 55,
+      "lining_stated_pct": 45,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 55,
+      "hides_declared": [
+        "goatskin suede",
+        "lambskin",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [
+        "Imported (country not given)"
+      ],
+      "observed_markdowns": 4
+    },
+    {
+      "rank": 18,
+      "slug": "lagence",
+      "brand": "L'AGENCE",
+      "profile_url": "https://scorelook.style/us-leather-brands/lagence",
+      "verified_pieces": 2,
+      "apparel_pieces": 2,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants"
+      ],
+      "avg_label_score": 2.5,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 725.0,
+      "max_price_usd": 2200.0,
+      "median_price_usd": 1462.5,
+      "median_cpw_5yr_usd": 6.09,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 50,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Imported (country not given)"
+      ],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 19,
+      "slug": "veronica-beard",
+      "brand": "Veronica Beard",
+      "profile_url": "https://scorelook.style/us-leather-brands/veronica-beard",
+      "verified_pieces": 10,
+      "apparel_pieces": 4,
+      "footwear_pairs": 6,
+      "categories": [
+        "skirts",
+        "jackets",
+        "footwear"
+      ],
+      "avg_label_score": 2.4,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 263.0,
+      "max_price_usd": 1798.0,
+      "median_price_usd": 495.0,
+      "median_cpw_5yr_usd": 2.06,
+      "hide_named_pct": 70,
+      "lining_stated_pct": 90,
+      "care_or_outsole_stated_pct": 10,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 70,
+      "hides_declared": [
+        "lambskin",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 20,
+      "slug": "retrofete",
+      "brand": "Retrofete",
+      "profile_url": "https://scorelook.style/us-leather-brands/retrofete",
+      "verified_pieces": 5,
+      "apparel_pieces": 5,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 2.4,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 348.0,
+      "max_price_usd": 1048.0,
+      "median_price_usd": 798.0,
+      "median_cpw_5yr_usd": 3.33,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 40,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "goatskin suede",
+        "lambskin"
+      ],
+      "countries_declared": [
+        "India"
+      ],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 21,
+      "slug": "co",
+      "brand": "Co",
+      "profile_url": "https://scorelook.style/us-leather-brands/co",
+      "verified_pieces": 5,
+      "apparel_pieces": 5,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants"
+      ],
+      "avg_label_score": 2.4,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 1015.0,
+      "max_price_usd": 2295.0,
+      "median_price_usd": 1795.0,
+      "median_cpw_5yr_usd": 4.48,
+      "hide_named_pct": 40,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "goatskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 5
+    },
+    {
+      "rank": 22,
+      "slug": "anine-bing",
+      "brand": "Anine Bing",
+      "profile_url": "https://scorelook.style/us-leather-brands/anine-bing",
+      "verified_pieces": 3,
+      "apparel_pieces": 0,
+      "footwear_pairs": 3,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 2.3,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 395.0,
+      "max_price_usd": 495.0,
+      "median_price_usd": 425.0,
+      "median_cpw_5yr_usd": 1.77,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 33,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "hide not named"
+      ],
+      "countries_declared": [
+        "Portugal",
+        "Spain"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 23,
+      "slug": "joseph",
+      "brand": "Joseph",
+      "profile_url": "https://scorelook.style/us-leather-brands/joseph",
+      "verified_pieces": 11,
+      "apparel_pieces": 11,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses"
+      ],
+      "avg_label_score": 2.1,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 842.8,
+      "max_price_usd": 3725.0,
+      "median_price_usd": 1855.0,
+      "median_cpw_5yr_usd": 7.73,
+      "hide_named_pct": 82,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 27,
+      "hides_declared": [
+        "goatskin",
+        "lambskin",
+        "sheepskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 4
+    },
+    {
+      "rank": 24,
+      "slug": "christopher-esber",
+      "brand": "Christopher Esber",
+      "profile_url": "https://scorelook.style/us-leather-brands/christopher-esber",
+      "verified_pieces": 9,
+      "apparel_pieces": 9,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses",
+        "jackets"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 1020.0,
+      "max_price_usd": 3995.0,
+      "median_price_usd": 1595.0,
+      "median_cpw_5yr_usd": 6.65,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 78,
+      "care_or_outsole_stated_pct": 22,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "goatskin",
+        "lambskin",
+        "sheepskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 3
+    },
+    {
+      "rank": 25,
+      "slug": "re-done",
+      "brand": "RE/DONE",
+      "profile_url": "https://scorelook.style/us-leather-brands/re-done",
+      "verified_pieces": 6,
+      "apparel_pieces": 6,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 360.0,
+      "max_price_usd": 1295.0,
+      "median_price_usd": 717.5,
+      "median_cpw_5yr_usd": 2.38,
+      "hide_named_pct": 67,
+      "lining_stated_pct": 33,
+      "care_or_outsole_stated_pct": 83,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 17,
+      "hides_declared": [
+        "calfskin suede",
+        "cowhide",
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 4
+    },
+    {
+      "rank": 26,
+      "slug": "ulla-johnson",
+      "brand": "Ulla Johnson",
+      "profile_url": "https://scorelook.style/us-leather-brands/ulla-johnson",
+      "verified_pieces": 5,
+      "apparel_pieces": 5,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 760.0,
+      "max_price_usd": 2200.0,
+      "median_price_usd": 1400.0,
+      "median_cpw_5yr_usd": 5.83,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 80,
+      "origin_stated_pct": 20,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 2
+    },
+    {
+      "rank": 27,
+      "slug": "schutz",
+      "brand": "Schutz",
+      "profile_url": "https://scorelook.style/us-leather-brands/schutz",
+      "verified_pieces": 4,
+      "apparel_pieces": 0,
+      "footwear_pairs": 4,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 110.6,
+      "max_price_usd": 258.0,
+      "median_price_usd": 213.0,
+      "median_cpw_5yr_usd": 0.89,
+      "hide_named_pct": 25,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 75,
+      "hides_declared": [
+        "patent leather"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 28,
+      "slug": "veda",
+      "brand": "VEDA",
+      "profile_url": "https://scorelook.style/us-leather-brands/veda",
+      "verified_pieces": 4,
+      "apparel_pieces": 4,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 398.0,
+      "max_price_usd": 598.0,
+      "median_price_usd": 473.0,
+      "median_cpw_5yr_usd": 1.98,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 25,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 75,
+      "hides_declared": [
+        "lambskin",
+        "lambskin suede"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 29,
+      "slug": "bassike",
+      "brand": "Bassike",
+      "profile_url": "https://scorelook.style/us-leather-brands/bassike",
+      "verified_pieces": 3,
+      "apparel_pieces": 3,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 895.0,
+      "max_price_usd": 3000.0,
+      "median_price_usd": 2000.0,
+      "median_cpw_5yr_usd": 8.33,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "hide not named"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 30,
+      "slug": "nili-lotan",
+      "brand": "Nili Lotan",
+      "profile_url": "https://scorelook.style/us-leather-brands/nili-lotan",
+      "verified_pieces": 2,
+      "apparel_pieces": 2,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 1990.0,
+      "max_price_usd": 1990.0,
+      "median_price_usd": 1990.0,
+      "median_cpw_5yr_usd": 5.38,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "calfskin",
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 2
+    },
+    {
+      "rank": 31,
+      "slug": "boden",
+      "brand": "Boden",
+      "profile_url": "https://scorelook.style/us-leather-brands/boden",
+      "verified_pieces": 1,
+      "apparel_pieces": 1,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 460.0,
+      "max_price_usd": 460.0,
+      "median_price_usd": 460.0,
+      "median_cpw_5yr_usd": 1.92,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 100,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "suede (hide not named)"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 32,
+      "slug": "good-american",
+      "brand": "Good American",
+      "profile_url": "https://scorelook.style/us-leather-brands/good-american",
+      "verified_pieces": 1,
+      "apparel_pieces": 1,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 498.0,
+      "max_price_usd": 498.0,
+      "median_price_usd": 498.0,
+      "median_cpw_5yr_usd": 2.08,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 33,
+      "slug": "ramy-brook",
+      "brand": "Ramy Brook",
+      "profile_url": "https://scorelook.style/us-leather-brands/ramy-brook",
+      "verified_pieces": 1,
+      "apparel_pieces": 1,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants"
+      ],
+      "avg_label_score": 2.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 1295.0,
+      "max_price_usd": 1295.0,
+      "median_price_usd": 1295.0,
+      "median_cpw_5yr_usd": 3.78,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 100,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "hide not named"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 34,
+      "slug": "proenza-schouler",
+      "brand": "Proenza Schouler",
+      "profile_url": "https://scorelook.style/us-leather-brands/proenza-schouler",
+      "verified_pieces": 9,
+      "apparel_pieces": 4,
+      "footwear_pairs": 5,
+      "categories": [
+        "skirts",
+        "pants",
+        "footwear"
+      ],
+      "avg_label_score": 1.9,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 890.0,
+      "max_price_usd": 2990.0,
+      "median_price_usd": 1015.0,
+      "median_cpw_5yr_usd": 4.15,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 33,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 56,
+      "hides_declared": [
+        "calfskin",
+        "calfskin suede",
+        "goatskin",
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 35,
+      "slug": "gabriela-hearst",
+      "brand": "Gabriela Hearst",
+      "profile_url": "https://scorelook.style/us-leather-brands/gabriela-hearst",
+      "verified_pieces": 9,
+      "apparel_pieces": 9,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses"
+      ],
+      "avg_label_score": 1.8,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 975.0,
+      "max_price_usd": 10500.0,
+      "median_price_usd": 5990.0,
+      "median_cpw_5yr_usd": 27.08,
+      "hide_named_pct": 56,
+      "lining_stated_pct": 22,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 100,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "goatskin suede",
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 36,
+      "slug": "frame",
+      "brand": "FRAME",
+      "profile_url": "https://scorelook.style/us-leather-brands/frame",
+      "verified_pieces": 6,
+      "apparel_pieces": 6,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 1.8,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 749.0,
+      "max_price_usd": 1698.0,
+      "median_price_usd": 1008.5,
+      "median_cpw_5yr_usd": 4.2,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 50,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 33,
+      "hides_declared": [
+        "calfskin suede",
+        "lambskin",
+        "lambskin suede"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 4
+    },
+    {
+      "rank": 37,
+      "slug": "lamarque",
+      "brand": "LAMARQUE",
+      "profile_url": "https://scorelook.style/us-leather-brands/lamarque",
+      "verified_pieces": 8,
+      "apparel_pieces": 8,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts",
+        "pants",
+        "dresses",
+        "jackets"
+      ],
+      "avg_label_score": 1.6,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 260.0,
+      "max_price_usd": 995.0,
+      "median_price_usd": 323.0,
+      "median_cpw_5yr_usd": 1.34,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 62,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "goatskin suede",
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 6
+    },
+    {
+      "rank": 38,
+      "slug": "khaite",
+      "brand": "Khaite",
+      "profile_url": "https://scorelook.style/us-leather-brands/khaite",
+      "verified_pieces": 8,
+      "apparel_pieces": 2,
+      "footwear_pairs": 6,
+      "categories": [
+        "pants",
+        "footwear"
+      ],
+      "avg_label_score": 1.5,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 445.0,
+      "max_price_usd": 5400.0,
+      "median_price_usd": 1035.0,
+      "median_cpw_5yr_usd": 4.31,
+      "hide_named_pct": 50,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 38,
+      "origin_stated_pct": 38,
+      "measurement_or_heel_stated_pct": 25,
+      "hides_declared": [
+        "calfskin",
+        "lambskin",
+        "patent leather"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 3
+    },
+    {
+      "rank": 39,
+      "slug": "cult-gaia",
+      "brand": "Cult Gaia",
+      "profile_url": "https://scorelook.style/us-leather-brands/cult-gaia",
+      "verified_pieces": 8,
+      "apparel_pieces": 5,
+      "footwear_pairs": 3,
+      "categories": [
+        "pants",
+        "jackets",
+        "footwear"
+      ],
+      "avg_label_score": 1.5,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 698.0,
+      "max_price_usd": 2298.0,
+      "median_price_usd": 1448.0,
+      "median_cpw_5yr_usd": 6.04,
+      "hide_named_pct": 75,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 25,
+      "origin_stated_pct": 12,
+      "measurement_or_heel_stated_pct": 38,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 40,
+      "slug": "understated-leather",
+      "brand": "Understated Leather",
+      "profile_url": "https://scorelook.style/us-leather-brands/understated-leather",
+      "verified_pieces": 2,
+      "apparel_pieces": 2,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants"
+      ],
+      "avg_label_score": 1.5,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 269.99,
+      "max_price_usd": 379.99,
+      "median_price_usd": 324.99,
+      "median_cpw_5yr_usd": 1.35,
+      "hide_named_pct": 50,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 100,
+      "hides_declared": [
+        "goatskin suede",
+        "suede (hide not named)"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 2
+    },
+    {
+      "rank": 41,
+      "slug": "jenni-kayne",
+      "brand": "Jenni Kayne",
+      "profile_url": "https://scorelook.style/us-leather-brands/jenni-kayne",
+      "verified_pieces": 4,
+      "apparel_pieces": 0,
+      "footwear_pairs": 4,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 1.2,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 445.0,
+      "max_price_usd": 645.0,
+      "median_price_usd": 530.0,
+      "median_cpw_5yr_usd": 2.21,
+      "hide_named_pct": 0,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 25,
+      "origin_stated_pct": 75,
+      "measurement_or_heel_stated_pct": 25,
+      "hides_declared": [
+        "hide not named"
+      ],
+      "countries_declared": [
+        "Italy"
+      ],
+      "observed_markdowns": 0
+    },
+    {
+      "rank": 42,
+      "slug": "m-gemi",
+      "brand": "M.Gemi",
+      "profile_url": "https://scorelook.style/us-leather-brands/m-gemi",
+      "verified_pieces": 5,
+      "apparel_pieces": 0,
+      "footwear_pairs": 5,
+      "categories": [
+        "footwear"
+      ],
+      "avg_label_score": 1.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 145.0,
+      "max_price_usd": 478.0,
+      "median_price_usd": 448.0,
+      "median_cpw_5yr_usd": 1.87,
+      "hide_named_pct": 20,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 60,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 20,
+      "hides_declared": [
+        "suede (hide not named)"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 1
+    },
+    {
+      "rank": 43,
+      "slug": "alice-and-olivia",
+      "brand": "Alice + Olivia",
+      "profile_url": "https://scorelook.style/us-leather-brands/alice-and-olivia",
+      "verified_pieces": 5,
+      "apparel_pieces": 5,
+      "footwear_pairs": 0,
+      "categories": [
+        "pants",
+        "jackets"
+      ],
+      "avg_label_score": 1.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 777.0,
+      "max_price_usd": 1995.0,
+      "median_price_usd": 1137.0,
+      "median_cpw_5yr_usd": 4.74,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "lambskin",
+        "lambskin suede"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 3
+    },
+    {
+      "rank": 44,
+      "slug": "tibi",
+      "brand": "Tibi",
+      "profile_url": "https://scorelook.style/us-leather-brands/tibi",
+      "verified_pieces": 2,
+      "apparel_pieces": 2,
+      "footwear_pairs": 0,
+      "categories": [
+        "skirts"
+      ],
+      "avg_label_score": 1.0,
+      "full_5_of_5_count": 0,
+      "min_price_usd": 1195.0,
+      "max_price_usd": 1395.0,
+      "median_price_usd": 1295.0,
+      "median_cpw_5yr_usd": 5.39,
+      "hide_named_pct": 100,
+      "lining_stated_pct": 0,
+      "care_or_outsole_stated_pct": 0,
+      "origin_stated_pct": 0,
+      "measurement_or_heel_stated_pct": 0,
+      "hides_declared": [
+        "lambskin"
+      ],
+      "countries_declared": [],
+      "observed_markdowns": 0
+    }
+  ]
+}
